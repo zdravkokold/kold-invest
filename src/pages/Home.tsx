@@ -288,7 +288,7 @@ export default function Home() {
                 {/* Avatar */}
                 <div className="relative w-20 h-20 mx-auto mb-4">
                   <div className="w-20 h-20 rounded-full bg-gradient-to-br from-navy-600 to-navy-800 flex items-center justify-center shadow-lg group-hover:shadow-navy-200 group-hover:shadow-xl transition-shadow duration-300">
-                    <span className="text-white text-xl font-bold">{initials(member.name)}</span>
+                    {/* <span className="text-white text-xl font-bold">{initials(member.name)}</span> */}
                   </div>
                   <div className="absolute -bottom-1 -right-1 w-7 h-7 bg-crimson-600 rounded-full flex items-center justify-center shadow-md">
                     <Users size={12} className="text-white" />
